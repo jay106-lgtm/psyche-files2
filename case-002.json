@@ -1,0 +1,234 @@
+{
+  "schemaVersion": "2.0.0",
+  "caseId": "CASE-002",
+  "code": "002",
+  "genre": "Psychological Heist Thriller",
+  "title": "The Zero-Day Heist",
+  "dateLabel": "14 November",
+  "locationLabel": "Helvetia ClearBank",
+  "entrySceneId": "SCN-C2-ARRIVAL",
+  "defaultLocationId": "LOC-C2-MEETING",
+  "defaultGuestId": "CHR-VICTOR",
+  "judgementType": "heist",
+  "acts": [
+    { "id": "ACT-1", "num": "I", "title": "The Breach", "subtitle": "Zero alarms, five participants, $200 million missing" },
+    { "id": "ACT-2", "num": "II", "title": "The Compartments", "subtitle": "Mapping what each person believed was happening" },
+    { "id": "ACT-3", "num": "III", "title": "The Nine-Minute Offset", "subtitle": "Tracing the quiet gap between schedule and execution" },
+    { "id": "ACT-4", "num": "IV", "title": "The Real Beneficiary", "subtitle": "Distinguishing clumsy fear from strategic control" },
+    { "id": "ACT-5", "num": "V", "title": "Final Judgement", "subtitle": "Reconstructing the operation before closing the file" }
+  ],
+  "canonicalTruth": {
+    "culpritId": "CHR-CLAIRE",
+    "culpritName": "Claire Moreau",
+    "institution": "Helvetia ClearBank",
+    "stolenAmount": "$200 million",
+    "summary": "Victor Lindemann designed the original five-way $40M split heist to expose Helvetia's clearing flaw at 02:18 UTC. Claire Moreau—hired as negotiator to keep communications compartmentalized—exploited that exact trust architecture. She suppressed Priya Nair from verifying a secondary 02:27 UTC handshake token with Victor (EVD-208, EVD-209), handed Tomas Novak a handwritten nine-minute offset note (EVD-211) instructing him not to contact Priya, let Daniel Okafor's panicked post-event badge edit act as institutional camouflage (EVD-207), and routed 100% of the $200M into Aurelia Holdings, a blind offshore trust established three weeks earlier (EVD-210).",
+    "corroboratingEvidenceIds": ["EVD-201", "EVD-207", "EVD-208", "EVD-209", "EVD-210", "EVD-211"]
+  },
+  "timelineBaseEvents": [
+    {
+      "id": "TL-C2-01",
+      "timeLabel": "01:00 UTC",
+      "title": "Original Five-Way Split Finalized",
+      "description": "Victor's blueprint scheduled a single 02:18 UTC trigger dividing $200M into five equal $40M escrow relays (EVD-203).",
+      "status": "established",
+      "sceneId": "SCN-C2-ARRIVAL"
+    },
+    {
+      "id": "TL-C2-02",
+      "timeLabel": "02:18 UTC",
+      "title": "Primary Reconciliation Window Opens",
+      "description": "Priya Nair's technical patch opens Helvetia's overnight settlement buffer cleanly with zero tripped alarms.",
+      "status": "established",
+      "sceneId": "SCN-C2-ARRIVAL"
+    },
+    {
+      "id": "TL-C2-03",
+      "timeLabel": "02:27 UTC",
+      "title": "Consolidated Payout Completed",
+      "description": "Nine minutes after the scheduled launch, all $200M exited into ONE single consolidated route instead of five split accounts (EVD-201).",
+      "status": "conflict",
+      "sceneId": "SCN-C2-ARRIVAL"
+    },
+    {
+      "id": "TL-C2-04",
+      "timeLabel": "02:41 UTC",
+      "title": "Overnight Ledger Closes — Alarms Nominal",
+      "description": "Perimeter sensors remain green throughout. Five participants hold incompatible beliefs about what just occurred.",
+      "status": "established",
+      "sceneId": "SCN-C2-ARRIVAL"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "SCN-C2-ARRIVAL",
+      "actId": "ACT-1",
+      "act": "ACT I — THE BREACH",
+      "timestamp": "03:40 UTC · 14 NOVEMBER",
+      "locationId": "LOC-C2-MEETING",
+      "title": "Helvetia ClearBank",
+      "subtitle": "All alarms green. $200 million gone. Five versions of the same night.",
+      "heroImage": "assets/images/c2-bank-exterior.jpg",
+      "classifiedDispatch": "HELVETIA CLEARBANK — 14 NOVEMBER, 03:40 UTC. Initial transaction, security, and role records logged (EVD-201 through EVD-206). Five participants contained for review.",
+      "paragraphs": [
+        "At 02:41 UTC, Helvetia ClearBank balanced its overnight ledger. Every door remained sealed. Every alarm stayed green. And $200 million had simply ceased to exist inside the settlement buffer.",
+        "Five individuals planned and executed the operation. Each believed they understood the terms. Each believed they understood the others. Yet the funds never split five ways—they vanished cleanly down a single route."
+      ],
+      "autoUnlockEvidence": ["EVD-201", "EVD-202", "EVD-203", "EVD-204", "EVD-205", "EVD-206"],
+      "speakerId": "CHR-VICTOR",
+      "dialogueVariants": [],
+      "journalEntry": {
+        "title": "Opened Case 002 — Helvetia ClearBank",
+        "category": "ARRIVAL",
+        "text": "Received initial operational packet (EVD-201 through EVD-206). $200M exited between 02:18 and 02:27 UTC into one consolidated channel with zero tripped alarms."
+      },
+      "decision": {
+        "id": "DEC-C2-01",
+        "title": "Initial Operational Priority",
+        "prompt": "Where do you direct your first serious examination?",
+        "context": "Five sharp minds sit inside separate rooms. What you verify first shapes which assumptions harden—and which discrepancies surface early.",
+        "requiresConfidence": true,
+        "allowReasoningNote": true,
+        "options": [
+          {
+            "id": "OPT-C2-TX",
+            "label": "Examine Financial Transaction & Routing Records",
+            "sublabel": "Start with the immutable settlement path inside the vault buffer to see where the split broke down.",
+            "strategyTag": "TRANSACTIONS_FIRST",
+            "branchTag": "c2_transactions",
+            "transitionLabel": "INTO THE SETTLEMENT BUFFER",
+            "nextSceneId": "SCN-C2-MID"
+          },
+          {
+            "id": "OPT-C2-COMMS",
+            "label": "Review the Group's Communication History",
+            "sublabel": "Start in the Private Meeting Room to examine who controlled information between participants.",
+            "strategyTag": "COMMS_FIRST",
+            "branchTag": "c2_comms",
+            "transitionLabel": "INTO THE MEETING ROOM",
+            "nextSceneId": "SCN-C2-MID"
+          },
+          {
+            "id": "OPT-C2-PEOPLE",
+            "label": "Interview the Five Participants Directly",
+            "sublabel": "Test each participant's belief about the plan, timing, and trust before anchoring on logs.",
+            "strategyTag": "PARTICIPANTS_FIRST",
+            "branchTag": "c2_participants",
+            "transitionLabel": "OPENING INTERVIEWS",
+            "nextSceneId": "SCN-C2-MID"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SCN-C2-MID",
+      "actId": "ACT-3",
+      "act": "ACT III — THE NINE-MINUTE OFFSET",
+      "timestamp": "04:12 UTC · 14 NOVEMBER",
+      "locationId": "LOC-C2-OPS",
+      "title": "Asymmetric Knowledge",
+      "subtitle": "Explore Locations, examine Evidence, and question all five participants before committing your next step.",
+      "heroImage": "assets/images/c2-ops-room.jpg",
+      "classifiedDispatch": "OPEN INVESTIGATION — Compare what Priya saw at 02:18 UTC, what Tomas executed at 02:27 UTC, and why Daniel edited his own lobby log at 02:38 UTC.",
+      "paragraphs": [
+        "Every participant acted rationally from inside the box of information they were handed. Check the Private Meeting Room, Operations Room, and Settlement Buffer Vault inside Locations—then bring discovered records directly into your interviews under Guests.",
+        "When you are ready to commit a mid-investigation strategic focus, record your reasoning below."
+      ],
+      "speakerId": "CHR-PRIYA",
+      "dialogueVariants": [
+        {
+          "requiredEvidence": ["EVD-209", "EVD-211"],
+          "speakerName": "Operational Note",
+          "text": "You now hold both the suppressed verification thread (EVD-209) and the nine-minute offset slip (EVD-211). Have you traced the outgoing routing mirror inside the Digital Security Archive?"
+        },
+        {
+          "default": true,
+          "speakerName": "Operational Note",
+          "text": "Ask Priya Nair directly about logs outside 02:18 UTC, and ask Tomas Novak the exact minute he triggered the console bridge."
+        }
+      ],
+      "decision": {
+        "id": "DEC-C2-02",
+        "title": "Mid-Operation Assessment",
+        "prompt": "Whose behavior or channel deserves your sharpest scrutiny now?",
+        "context": "Distinguish between who held the visible blueprint, who panicked afterward, and who quietly controlled the links between everyone else.",
+        "requiresConfidence": true,
+        "allowReasoningNote": true,
+        "options": [
+          {
+            "id": "OPT-C2-FOCUS-COMMS",
+            "label": "Focus on Communication Control & Blind Trust Routing",
+            "sublabel": "Test whether one participant weaponized compartmentalization to redirect the split.",
+            "strategyTag": "FOCUS_COMMS",
+            "branchTag": "c2_mid_comms",
+            "transitionLabel": "TRACING THE RELAYS",
+            "nextSceneId": "SCN-C2-ACT4"
+          },
+          {
+            "id": "OPT-C2-FOCUS-INSIDER",
+            "label": "Focus on Daniel's Badge Edit & Victor's Original Design",
+            "sublabel": "Test whether institutional access or original authorship explains the single payout.",
+            "strategyTag": "FOCUS_AUTHORSHIP",
+            "branchTag": "c2_mid_authorship",
+            "transitionLabel": "TESTING AUTHORSHIP",
+            "nextSceneId": "SCN-C2-ACT4"
+          },
+          {
+            "id": "OPT-C2-FOCUS-TECH",
+            "label": "Focus on the Technical Split Between 02:18 and 02:27 UTC",
+            "sublabel": "Test whether the nine-minute drift was an accidental bug or an intentional offset.",
+            "strategyTag": "FOCUS_TIMING",
+            "branchTag": "c2_mid_timing",
+            "transitionLabel": "AUDITING TIMESTAMPS",
+            "nextSceneId": "SCN-C2-ACT4"
+          }
+        ]
+      }
+    },
+    {
+      "id": "SCN-C2-ACT4",
+      "actId": "ACT-4",
+      "act": "ACT IV — THE REAL BENEFICIARY",
+      "timestamp": "04:45 UTC · 14 NOVEMBER",
+      "locationId": "LOC-C2-SECURITY",
+      "title": "Before the Clearing House Opens",
+      "subtitle": "Finish checking any remaining rooms, exhibits, or interviews—then submit your Final Judgement.",
+      "heroImage": "assets/images/c2-comm-logs.jpg",
+      "classifiedDispatch": "PRE-OPEN CHECKPOINT — Open Final Judgement whenever your reconstruction of the operation and manipulation is ready.",
+      "paragraphs": [
+        "In a room full of professionals who agreed to bend the rules, fear looks identical to guilt—and composure looks identical to innocence. Only the channels, clocks, and destination mirrors separate a mistake from a trap.",
+        "Proceed to Final Judgement whenever you are ready to submit your assessment."
+      ],
+      "continueLabel": "Proceed to Final Judgement",
+      "transitionLabel": "OPENING FINAL JUDGEMENT",
+      "openJudgementOnContinue": true
+    }
+  ],
+  "endings": [
+    {
+      "id": "END-C2-01",
+      "code": "OUTCOME 01",
+      "title": "The Architect Unmasked",
+      "subtitle": "You identified Claire Moreau and anchored your reconstruction across the suppressed relays, nine-minute offset, and blind trust record."
+    },
+    {
+      "id": "END-C2-02",
+      "code": "OUTCOME 02",
+      "title": "Correct Read, Partial Proof",
+      "subtitle": "You identified Claire Moreau as the manipulator, though key corroborating records stayed outside your file."
+    },
+    {
+      "id": "END-C2-03",
+      "code": "OUTCOME 03",
+      "title": "Misdirected Trust",
+      "subtitle": "Your accusation landed on another participant whose real secret or visible role diverted attention from who controlled the channels."
+    },
+    {
+      "id": "END-C2-04",
+      "code": "OUTCOME 04",
+      "title": "Insufficient Attribution",
+      "subtitle": "You declined to name a single manipulator, concluding the available record did not yet justify a definitive charge."
+    }
+  ]
+}
+

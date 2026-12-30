@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "OPERATIONAL-BRIEFING",
+  "title": "The Operational Briefing",
+  "subtitle": "A quick orientation to reading transaction logs, communication records, and participant beliefs using a fictional practice node.",
+  "practiceCaseName": "Practice File — Meridian Clearing Node",
+  "modules": [
+    {
+      "id": "OP-01",
+      "index": "01",
+      "title": "Reading Transaction Records",
+      "summary": "Settlement ledgers separate nominal timestamp from execution timestamp. A mismatch does not prove malice on its own—it highlights where human confirmation or routing changed.",
+      "taskPrompt": "Inspect the practice settlement slip below to see what fields matter.",
+      "interactionType": "evidence-practice",
+      "practiceEvidence": {
+        "code": "OPR-01",
+        "title": "Meridian Batch Transfer Slip",
+        "category": "PRACTICE LEDGER",
+        "source": "Fictional Practice Node — Clearing Desk",
+        "reliability": "System-generated batch log",
+        "description": "Batch #441 scheduled for 01:10 UTC, actually executed at 01:19 UTC through Relay B instead of Relay A.",
+        "establishes": "A nine-minute execution offset occurred and a secondary relay was used.",
+        "doesNotEstablish": "Does not identify who authorized the offset or whether it was an error versus deliberate routing."
+      }
+    },
+    {
+      "id": "OP-02",
+      "index": "02",
+      "title": "Reviewing Communication Logs",
+      "summary": "In compartmentalized operations, compare *who* could speak to *whom*—not just what each message says. Missing direct channels are often as revealing as the messages sent.",
+      "taskPrompt": "Inspect both points inside the fictional Meridian relay hub.",
+      "interactionType": "location-practice",
+      "practiceLocation": {
+        "name": "Meridian Clearing Node — Practice Log Hub",
+        "description": "Select each entry to inspect how separate channels produce different beliefs inside one team.",
+        "hotspots": [
+          {
+            "id": "op-hs-msg",
+            "label": "Hub Channel A",
+            "detail": "Coordinator confirms 01:10 UTC launch to the engineer—never copying the operator."
+          },
+          {
+            "id": "op-hs-clock",
+            "label": "Hub Channel B",
+            "detail": "Operator receives a separate handwritten note listing 01:19 UTC as the backup launch window."
+          }
+        ]
+      }
+    },
+    {
+      "id": "OP-03",
+      "index": "03",
+      "title": "Comparing Participant Accounts",
+      "summary": "Two people can recall contradictory versions of the same night because they were genuinely handed different facts—not necessarily because both are lying.",
+      "taskPrompt": "Ask the practice question, then present the batch slip (OPR-01) to compare the response.",
+      "interactionType": "interview-practice",
+      "practiceDialogue": {
+        "speaker": "Jonas Weber (Practice Contact)",
+        "initial": "\"Everyone ran the same schedule. Nothing drifted.\"",
+        "generalReply": "\"I followed the time the coordinator sent me directly.\"",
+        "evidenceLabel": "Present Batch Slip (OPR-01)",
+        "evidenceReply": "\"Wait—01:10? My note definitely said 01:19. Why wasn't I copied on the original thread?\""
+      }
+    },
+    {
+      "id": "OP-04",
+      "index": "04",
+      "title": "Mapping Strategic Relationships",
+      "summary": "Use the Evidence Board to connect transactions, logs, and participants—distinguishing confirmed facts from assumptions about who knew what.",
+      "taskPrompt": "Connect the practice items below to create a typed relationship.",
+      "interactionType": "board-practice"
+    }
+  ]
+}
+

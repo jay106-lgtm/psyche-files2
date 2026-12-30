@@ -1,0 +1,179 @@
+/* ==========================================================================
+   THE PSYCHE FILES — RESPONSIVE ADAPTATIONS (DESKTOP-FIRST)
+   ========================================================================== */
+
+@media (max-width: 1120px) {
+  #workspace-phase-label {
+    display: none;
+  }
+
+  .guest-roster-grid,
+  .guest-roster-grid--5 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .methodology-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .archive-hero {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .archive-hero__stats {
+    border-left: none;
+    border-top: 1px solid var(--line-subtle);
+    padding-left: 0;
+    padding-top: 1.5rem;
+  }
+
+  .case-card--featured {
+    grid-template-columns: 1fr;
+  }
+
+  .questions-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dossier-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .workspace-body {
+    grid-template-columns: 1fr;
+  }
+
+  .workspace-rail {
+    border-right: none;
+    border-bottom: 1px solid var(--line-subtle);
+    padding: 0;
+  }
+
+  .rail-nav {
+    flex-direction: row;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .rail-btn {
+    width: auto;
+    white-space: nowrap;
+    border-left: none;
+    border-bottom: 2px solid transparent;
+    padding: 0.75rem 0.95rem;
+  }
+
+  .rail-btn.is-active {
+    border-left-color: transparent;
+    border-bottom-color: var(--accent-crimson-bright);
+  }
+
+  .rail-meta {
+    display: none;
+  }
+
+  .workspace-main {
+    padding: 1.4rem 1.25rem 3.5rem;
+  }
+
+  .evidence-grid,
+  .decision-controls,
+  .report-dimensions,
+  .report-split-grid,
+  .tendency-card__grid,
+  .locations-layout,
+  .interview-layout,
+  .judgement-grid,
+  .concept-card__grid,
+  .modal-evidence-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .tutorial-steps-bar {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .interview-header {
+    grid-template-columns: 1fr;
+  }
+
+  .guide-steps-strip,
+  .guide-modal-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .guest-roster-grid,
+  .guest-roster-grid--5 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .case-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .case-card--featured {
+    grid-column: span 1;
+  }
+
+  .report-history-row {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .global-topbar {
+    padding: 0 1rem;
+  }
+
+  .page-shell {
+    padding: 5.5rem 1.15rem 3.5rem;
+  }
+
+  .methodology-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .workspace-header {
+    padding: 0 0.85rem;
+  }
+
+  .workspace-case-label {
+    display: none;
+  }
+
+  .scene-hero {
+    height: 220px;
+  }
+
+  .scene-content {
+    padding: 1.35rem 1.15rem 1.75rem;
+  }
+
+  .decision-panel {
+    padding: 1.25rem;
+  }
+
+  .dossier-card {
+    grid-template-columns: 1fr;
+  }
+
+  .dossier-card__portrait {
+    height: 220px;
+  }
+
+  .journal-form {
+    flex-direction: column;
+  }
+
+  .board-stage {
+    height: 440px;
+  }
+
+  .board-node {
+    width: 152px;
+  }
+}
