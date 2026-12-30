@@ -1,0 +1,334 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "CASE-001",
+  "characters": [
+    {
+      "id": "CHR-ADRIAN",
+      "name": "Adrian Voss",
+      "role": "Victim — Estate Owner & Art Collector",
+      "status": "DECEASED",
+      "classification": "VICTIM",
+      "portrait": "assets/images/portrait-adrian-voss.jpg",
+      "summary": "Wealthy private art collector found dead inside the Private Library of Blackwood Manor at 11:25 PM on 23 October.",
+      "background": "Built an influential private collection over three decades. Known for meticulous record-keeping and sudden, quiet decisiveness when integrity came into question.",
+      "motive": "Not applicable (victim).",
+      "secret": "Had quietly confirmed irregularities in the provenance documentation for 'The Orchard at Dusk' and intended to confront Isabelle Laurent directly.",
+      "knows": ["Irregularities in 'The Orchard at Dusk' certificate", "His intention to amend his will"],
+      "doesNotKnow": ["That the confrontation would turn fatal"],
+      "conceals": "Withheld his inquiry draft from the other guests before dinner.",
+      "initialStatement": "No statement (deceased).",
+      "relationships": [
+        { "targetId": "CHR-ELENA", "label": "Wife" },
+        { "targetId": "CHR-MARCUS", "label": "Son" },
+        { "targetId": "CHR-ISABELLE", "label": "Art Curator" },
+        { "targetId": "CHR-RICHARD", "label": "Estate Lawyer" },
+        { "targetId": "CHR-NADIA", "label": "Invited Journalist" }
+      ],
+      "baseNotes": [
+        {
+          "id": "CN-ADR-1",
+          "tag": "DISCOVERY",
+          "text": "Found deceased inside the Private Library at 11:25 PM. Preliminary exam estimates the fatal blow occurred between 10:35 PM and 11:05 PM."
+        }
+      ],
+      "unlockableNotes": [
+        {
+          "id": "CN-ADR-2",
+          "requiredEvidence": ["EVD-008"],
+          "tag": "PRIVATE INQUIRY",
+          "text": "Personally circled watermark and date anomalies on the provenance certificate for 'The Orchard at Dusk'."
+        }
+      ],
+      "interviewable": false,
+      "questions": []
+    },
+    {
+      "id": "CHR-ELENA",
+      "name": "Elena Voss",
+      "role": "Wife of Adrian Voss",
+      "status": "ON GROUNDS",
+      "classification": "GUEST",
+      "portrait": "assets/images/portrait-elena-voss.jpg",
+      "summary": "Composed, poised, and protective of the family name. Speaks carefully whenever Adrian's estate affairs are mentioned.",
+      "background": "Married to Adrian for twenty years. Deeply involved in Blackwood Manor's social standing and charitable patronage.",
+      "motive": "Concerns regarding Adrian's proposed changes to his will.",
+      "secret": "Had a tense private argument with Adrian earlier that evening about revisions to the will—and feared how openly airing it would look.",
+      "knows": ["She argued with Adrian earlier before dinner", "Adrian had been distracted and unusually private all week"],
+      "doesNotKnow": ["The provenance falsification", "Where 'The Orchard at Dusk' was hidden", "What occurred in the library after 10:35 PM"],
+      "conceals": "Her argument with Adrian and anxiety over the revised will.",
+      "initialStatement": "\"I spent the late evening inside the Drawing Room. We had no quarrel—nothing out of the ordinary.\"",
+      "relationships": [
+        { "targetId": "CHR-ADRIAN", "label": "Husband (deceased)" },
+        { "targetId": "CHR-MARCUS", "label": "Son" },
+        { "targetId": "CHR-RICHARD", "label": "Family lawyer" }
+      ],
+      "baseNotes": [
+        {
+          "id": "CN-ELE-1",
+          "tag": "INITIAL ACCOUNT",
+          "text": "Claims she remained inside the Drawing Room and heard no disturbance from the Private Library."
+        }
+      ],
+      "unlockableNotes": [],
+      "interviewable": true,
+      "questions": [
+        {
+          "id": "Q-ELE-1",
+          "label": "Ask about her evening with Adrian",
+          "reply": "\"We were cordial at dinner, as always. Afterward I remained in the Drawing Room with tea while everyone dispersed to their own rooms.\"",
+          "disclosureNote": "Maintains dinner was calm; phrasing turns slightly brisk when asked directly about Adrian's mood."
+        },
+        {
+          "id": "Q-ELE-2",
+          "label": "Ask why Adrian seemed preoccupied this week",
+          "reply": "\"He spoke with Richard twice behind closed doors. Honestly, I assumed it was estate business. Adrian disliked anyone peering over his desk.\"",
+          "disclosureNote": "Links Adrian's recent closed-door meetings to Richard Hale."
+        },
+        {
+          "id": "Q-ELE-3",
+          "label": "Present Private Correspondence (EVD-010)",
+          "requiresEvidence": "EVD-010",
+          "reply": "\"Very well—we argued before dinner. He mentioned revising the will, and I lost my temper briefly. That does not mean I walked into that library afterward. Look at what else he was angry about—it wasn't only family money.\"",
+          "unlocksFlag": "elena_disclosed_will_dispute",
+          "disclosureNote": "Admits to an earlier argument over proposed changes to Adrian's will, explaining her initial evasion."
+        },
+        {
+          "id": "Q-ELE-ACC",
+          "label": "Accuse Elena directly",
+          "isAccusation": true,
+          "reply": "\"You are mistaking pride and fear of scandal for murder. I stayed inside the Drawing Room, and I never lifted a hand against my husband. If you stop looking because I lied about a quarrel, whoever did this walks free.\"",
+          "disclosureNote": "Reacts indignantly; rejects the accusation calmly and insists her dishonesty was limited to the will argument."
+        }
+      ]
+    },
+    {
+      "id": "CHR-MARCUS",
+      "name": "Marcus Voss",
+      "role": "Son of Adrian Voss",
+      "status": "ON GROUNDS",
+      "classification": "GUEST",
+      "portrait": "assets/images/portrait-marcus-voss.jpg",
+      "summary": "Restless, defensive under scrutiny, and visibly strained about money. Easily draws early suspicion.",
+      "background": "Attempted several independent ventures outside his father's shadow. Facing mounting personal debts concealed from the family.",
+      "motive": "Severe financial pressure.",
+      "secret": "Quietly walked into the Art Gallery earlier that evening to inspect the collection and weigh his financial predicament—NOT to steal or harm Adrian.",
+      "knows": ["He stepped into the Art Gallery briefly earlier in the evening", "The painting was still hanging when he left the gallery"],
+      "doesNotKnow": ["Who killed Adrian", "That 'The Orchard at Dusk' sits inside Conservation Crate B-04", "The forged provenance details"],
+      "conceals": "His personal debt and his brief presence near the Art Gallery.",
+      "initialStatement": "\"I barely moved from the downstairs rooms all evening. I know nothing about a missing painting.\"",
+      "relationships": [
+        { "targetId": "CHR-ADRIAN", "label": "Father (deceased)" },
+        { "targetId": "CHR-ELENA", "label": "Mother" }
+      ],
+      "baseNotes": [
+        {
+          "id": "CN-MAR-1",
+          "tag": "INITIAL ACCOUNT",
+          "text": "Claims he remained downstairs and had no reason to approach the north-wing Art Gallery."
+        }
+      ],
+      "unlockableNotes": [],
+      "interviewable": true,
+      "questions": [
+        {
+          "id": "Q-MAR-1",
+          "label": "Ask about his relationship with Adrian recently",
+          "reply": "\"Tense. It's always tense when he thinks you've disappointed him. That doesn't make tonight my doing.\"",
+          "disclosureNote": "Defensive and irritable, though vague on specifics."
+        },
+        {
+          "id": "Q-MAR-2",
+          "label": "Ask directly about his movements near the gallery",
+          "reply": "\"Why would I go up there? I stayed by the hall bench and cleared my head.\"",
+          "disclosureNote": "Avoids direct eye contact while denying entering the north wing."
+        },
+        {
+          "id": "Q-MAR-3",
+          "label": "Present Gallery Photographs (EVD-011)",
+          "requiresEvidence": "EVD-011",
+          "reply": "\"Fine—I stepped inside the gallery around ten to look at the wall. I owe more money than I want to admit, and I was sick thinking about what my father would sell. The painting was still hanging there when I walked out! And whoever unlatched it didn't fumble around like me—they knew that hardware cold.\"",
+          "unlocksFlag": "marcus_disclosed_gallery_visit",
+          "disclosureNote": "Admits financial trouble and briefly entering the gallery around 10:00 PM; insists 'The Orchard at Dusk' was still hung when he left."
+        },
+        {
+          "id": "Q-MAR-ACC",
+          "label": "Accuse Marcus directly",
+          "isAccusation": true,
+          "reply": "\"Easy answer, isn't it? The broke son near the gallery. Check the frame, check the ledgers, check who actually runs that wing. I didn't touch my father and I didn't touch that canvas.\"",
+          "disclosureNote": "Responds with sharp bitterness; points out that familiarity with gallery hardware points elsewhere."
+        }
+      ]
+    },
+    {
+      "id": "CHR-ISABELLE",
+      "name": "Isabelle Laurent",
+      "role": "Art Curator — Blackwood Collection",
+      "status": "ON GROUNDS",
+      "classification": "GUEST",
+      "portrait": "assets/images/portrait-isabelle-laurent.jpg",
+      "summary": "Measured, articulate, and fiercely protective of her professional reputation. Oversees every frame, ledger, and certificate inside the north wing.",
+      "background": "Trusted curator who oversaw Adrian Voss's acquisitions for over a decade. Co-signed the original authentication certificate for 'The Orchard at Dusk' years earlier.",
+      "motive": "Protecting her career and concealing an earlier false authentication she knowingly supported.",
+      "secret": "Supported falsified provenance documentation for 'The Orchard at Dusk' to bury a past professional mistake. When Adrian confronted her in the Private Library around 10:40 PM, she struck him with a heavy bronze bookend, staged the scene, and hid the canvas in Conservation Crate B-04.",
+      "knows": ["Every detail of the false provenance certificate", "She confronted Adrian inside the library around 10:40–10:48 PM", "Where 'The Orchard at Dusk' is hidden inside Crate B-04"],
+      "doesNotKnow": ["How much Nadia Reed already possesses", "Whether the unlogged conservation entry was already noticed"],
+      "conceals": "Her role in the false authentication, the confrontation, the fatal blow, and the hiding place of the painting.",
+      "initialStatement": "\"I spoke briefly with Adrian around 10:15 PM and left him alive in the library. When I passed the gallery earlier, everything was in order.\"",
+      "relationships": [
+        { "targetId": "CHR-ADRIAN", "label": "Employer & collector" },
+        { "targetId": "CHR-NADIA", "label": "Inquiring journalist" }
+      ],
+      "baseNotes": [
+        {
+          "id": "CN-ISA-1",
+          "tag": "INITIAL ACCOUNT",
+          "text": "States she left Adrian alive at roughly 10:15 PM and retired toward the hall corridor."
+        }
+      ],
+      "unlockableNotes": [],
+      "interviewable": true,
+      "questions": [
+        {
+          "id": "Q-ISA-1",
+          "label": "Ask when she last saw Adrian alive",
+          "reply": "\"Shortly after ten—around 10:15 PM. He was tired, reading near the lamp. I had no reason to return to the library.\"",
+          "disclosureNote": "Gives an unusually neat timestamp of 10:15 PM, earlier than the preliminary medical window (10:35–11:05 PM)."
+        },
+        {
+          "id": "Q-ISA-2",
+          "label": "Ask about 'The Orchard at Dusk' and its history",
+          "reply": "\"A cherished piece in Adrian's holdings. I oversaw its framing and condition audits myself. I can hardly imagine anyone daring to remove it carelessly.\"",
+          "disclosureNote": "Smooth, authoritative tone; reframes the missing canvas solely as external theft."
+        },
+        {
+          "id": "Q-ISA-3",
+          "label": "Present Provenance Certificate (EVD-008)",
+          "requiresEvidence": "EVD-008",
+          "reply": "\"Old auction indices are notoriously messy. You're reading too much into pencil marks on a collector's folder. Adrian had doubts about everything from time to time—that proves nothing about tonight.\"",
+          "unlocksFlag": "isabelle_deflected_provenance",
+          "disclosureNote": "Calmly minimizes Adrian's circled irregularities without directly explaining the mismatched auction date."
+        },
+        {
+          "id": "Q-ISA-4",
+          "label": "Present Storage Inventory (EVD-012) & Conservation Record (EVD-007)",
+          "requiresEvidence": "EVD-012",
+          "reply": "\"...If the canvas was placed in Crate B-04, it was only to shield it from humidity after I realized the room felt damp. You cannot prove I harmed Adrian simply because I know how to handle my own collection.\"",
+          "unlocksFlag": "isabelle_confronted_storage",
+          "disclosureNote": "Visible crack in composure: shifts abruptly from 'I know nothing of the theft' to offering a protective-storage excuse for why the missing painting sat concealed inside Crate B-04."
+        },
+        {
+          "id": "Q-ISA-ACC",
+          "label": "Accuse Isabelle directly",
+          "isAccusation": true,
+          "reply": "\"Be careful what you put on record. Unless you can tie the library, the provenance, and that storage crate together with real evidence—not suspicion—your accusation will not survive scrutiny.\"",
+          "disclosureNote": "Stays disciplined and guarded; challenges the investigator to ground the accusation in corroborated evidence rather than suspicion alone."
+        }
+      ]
+    },
+    {
+      "id": "CHR-RICHARD",
+      "name": "Richard Hale",
+      "role": "Estate Lawyer",
+      "status": "ON GROUNDS",
+      "classification": "GUEST",
+      "portrait": "assets/images/portrait-richard-hale.jpg",
+      "summary": "Dry, procedural, and alert to legal exposure. Spent the evening inside the West Study behind a partially closed door.",
+      "background": "Long-time counsel managing Blackwood estate contracts and private financial arrangements.",
+      "motive": "Exposure of questionable financial transfers detailed in legal correspondence.",
+      "secret": "Carried private correspondence inside his briefcase concerning irregular financial transfers unrelated to the painting or the murder.",
+      "knows": ["Adrian spoke of 'a serious matter of professional dishonesty' earlier this week", "Adrian planned to speak privately to one guest after dinner"],
+      "doesNotKnow": ["The identity of the painting's forger", "Where the missing painting is hidden", "What transpired at 10:48 PM"],
+      "conceals": "Legal correspondence regarding questionable financial transactions.",
+      "initialStatement": "\"I remained in the West Study organizing ordinary estate papers. Nothing extraordinary crossed my desk tonight.\"",
+      "relationships": [
+        { "targetId": "CHR-ADRIAN", "label": "Client (deceased)" },
+        { "targetId": "CHR-ELENA", "label": "Family contact" }
+      ],
+      "baseNotes": [
+        {
+          "id": "CN-RIC-1",
+          "tag": "INITIAL ACCOUNT",
+          "text": "Claims he stayed in the West Study handling routine paperwork all evening."
+        }
+      ],
+      "unlockableNotes": [],
+      "interviewable": true,
+      "questions": [
+        {
+          "id": "Q-RIC-1",
+          "label": "Ask what brought him to Blackwood Manor tonight",
+          "reply": "\"Routine estate administration. Adrian preferred having counsel nearby when reviewing sensitive holdings.\"",
+          "disclosureNote": "Strictly formal phrasing; leaves unclear why 'sensitive holdings' required late-night review."
+        },
+        {
+          "id": "Q-RIC-2",
+          "label": "Present Private Correspondence (EVD-010)",
+          "requiresEvidence": "EVD-010",
+          "reply": "\"Very well—the financial transfer queries inside my folio are embarrassing and potentially improper, which is why I kept quiet. I have no love of exposure. But Adrian's draft about 'The Orchard at Dusk' has nothing to do with my firm. He wasn't calling me into the library tonight—he asked for Isabelle.\"",
+          "unlocksFlag": "richard_disclosed_correspondence",
+          "disclosureNote": "Separates his own questionable financial dealings from Adrian's provenance confrontation with Isabelle."
+        },
+        {
+          "id": "Q-RIC-ACC",
+          "label": "Accuse Richard directly",
+          "isAccusation": true,
+          "reply": "\"I am guilty of questionable compliance, not homicide. Look at the physical window and who Adrian summoned after dinner. If you confuse financial secrecy with blunt-force violence, you build a case that collapses.\"",
+          "disclosureNote": "Maintains cool legal detachment and points to the evidentiary distinction between financial concealment and murder."
+        }
+      ]
+    },
+    {
+      "id": "CHR-NADIA",
+      "name": "Nadia Reed",
+      "role": "Investigative Journalist",
+      "status": "ON GROUNDS",
+      "classification": "GUEST",
+      "portrait": "assets/images/portrait-nadia-reed.jpg",
+      "summary": "Observant, quietly persistent, and protective of her unpublished sources. Arrived under a polite social invitation.",
+      "background": "Specializes in European art-market fraud and provenance scandals. Has been quietly researching 'The Orchard at Dusk' for months.",
+      "motive": "Protecting her unpublished source material and avoiding premature disclosure.",
+      "secret": "Carried independent archival documentation contradicting 'The Orchard at Dusk' authentication certificate—kept concealed to protect her story and source.",
+      "knows": ["Independent auction register proves 'The Orchard at Dusk' provenance is false", "She watched Isabelle react sharply when the painting's era came up over dinner"],
+      "doesNotKnow": ["That Adrian had already drafted an inquiry letter", "Where the canvas was hidden", "The fatal blow in the library"],
+      "conceals": "Her independent source document proving the provenance claim is false.",
+      "initialStatement": "\"I was invited as a guest covering regional architecture. I spent most of the evening taking quiet notes.\"",
+      "relationships": [
+        { "targetId": "CHR-ADRIAN", "label": "Host (deceased)" },
+        { "targetId": "CHR-ISABELLE", "label": "Observed at dinner" }
+      ],
+      "baseNotes": [
+        {
+          "id": "CN-NAD-1",
+          "tag": "INITIAL ACCOUNT",
+          "text": "Frames her visit as a harmless architectural feature piece."
+        }
+      ],
+      "unlockableNotes": [],
+      "interviewable": true,
+      "questions": [
+        {
+          "id": "Q-NAD-1",
+          "label": "Ask about her impressions at dinner",
+          "reply": "\"Polite surface, sharp undercurrents. Elena looked tense with Adrian, Marcus looked restless—and Isabelle went very still whenever older European auction houses were mentioned.\"",
+          "disclosureNote": "Offers a sharp third-party observation of the dinner mood without yet naming her source material."
+        },
+        {
+          "id": "Q-NAD-2",
+          "label": "Present Provenance Certificate (EVD-008)",
+          "requiresEvidence": "EVD-008",
+          "reply": "\"Alright—you already have half the story. I didn't come here for architecture. Take this copy from an independent auction register: the authentic canvas cited on that certificate never entered Blackwood Manor. I kept it quiet to protect my source, not because I killed Adrian.\"",
+          "unlocksEvidence": "EVD-009",
+          "unlocksFlag": "nadia_shared_source",
+          "disclosureNote": "Shares independent archival proof (EVD-009) contradicting Isabelle Laurent's provenance certificate."
+        },
+        {
+          "id": "Q-NAD-ACC",
+          "label": "Accuse Nadia directly",
+          "isAccusation": true,
+          "reply": "\"I came to expose a forged painting, not silence the collector who wanted it exposed. Think carefully—Adrian dying helps the person hiding the flaw, not the journalist reporting it.\"",
+          "disclosureNote": "Points out that Adrian's death runs directly counter to her own incentive."
+        }
+      ]
+    }
+  ]
+}

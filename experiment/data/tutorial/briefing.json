@@ -1,0 +1,119 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "TUTORIAL-BRIEFING",
+  "title": "The Investigator's Briefing",
+  "subtitle": "An orientation to case navigation, records, interviews, and spatial synthesis using a fictional practice file.",
+  "practiceCaseName": "Practice File — Harborline Clockshop",
+  "modules": [
+    {
+      "id": "TUT-01",
+      "index": "01",
+      "title": "Case Navigation",
+      "summary": "Every investigation opens into a structured workspace. The left rail lets you move freely between your active case file, navigable rooms, recovered exhibits, dossiers, journal, timeline, theories, and evidence board without losing your place.",
+      "taskPrompt": "Practice switching between available sections using the controls below, then confirm you are ready to proceed.",
+      "interactionType": "nav-practice",
+      "practiceTabs": [
+        { "id": "file", "label": "Case File", "note": "Displays the current narrative situation, active act, and moments requiring an investigative commitment." },
+        { "id": "rooms", "label": "Locations", "note": "Lists accessible rooms. Entering a room reveals physical objects and documents you can examine directly." },
+        { "id": "records", "label": "Case Record", "note": "Preserves every significant step you took along with the exact reasoning you wrote at that moment." }
+      ]
+    },
+    {
+      "id": "TUT-02",
+      "index": "02",
+      "title": "Evidence Inventory",
+      "summary": "Recovered material enters your Evidence Inventory. Always examine both what an exhibit establishes and what it does NOT establish—over-reading a single object is one of the easiest mistakes inside a complex file.",
+      "taskPrompt": "Open and inspect the practice exhibit below to complete this step.",
+      "interactionType": "evidence-practice",
+      "practiceEvidence": {
+        "code": "PRC-01",
+        "title": "Harborline Counter Receipt",
+        "category": "PRACTICE DOCUMENT",
+        "source": "Fictional Practice File — Front Counter",
+        "reliability": "Dated register slip (unverified signature)",
+        "description": "A torn shop receipt timestamped 6:40 PM for a brass regulator key. No customer name appears on the line.",
+        "establishes": "A brass regulator key was logged out at 6:40 PM according to the counter slip.",
+        "doesNotEstablish": "Does not confirm who collected the key or whether the clock on the register matched actual time."
+      }
+    },
+    {
+      "id": "TUT-03",
+      "index": "03",
+      "title": "Investigation Locations",
+      "summary": "Inside a case, you enter individual rooms and inspect physical points of interest. Some rooms only open once new information makes them relevant.",
+      "taskPrompt": "Enter the fictional Harborline Clockshop workshop below and inspect both highlighted points.",
+      "interactionType": "location-practice",
+      "practiceLocation": {
+        "name": "Harborline Clockshop — Practice Workshop",
+        "description": "A narrow workbench smelled faintly of oil and dust. Select each examination point to see what a close inspection records.",
+        "hotspots": [
+          {
+            "id": "hs-bench",
+            "label": "Oak Workbench",
+            "detail": "Three unfinished pocket watches rest in numbered trays. One tray sits empty with a fresh chalk outline."
+          },
+          {
+            "id": "hs-register",
+            "label": "Open Appointment Book",
+            "detail": "The final entry for the evening has been crossed out neatly with the same nib used elsewhere on the page."
+          }
+        ]
+      }
+    },
+    {
+      "id": "TUT-04",
+      "index": "04",
+      "title": "Character Dossiers",
+      "summary": "Dossiers hold what you know about each person inside the file: their background, initial statement, and any disclosures gathered through conversation. People inside an inquiry rarely share identical knowledge.",
+      "taskPrompt": "Open the practice dossier below and review its separated fields.",
+      "interactionType": "dossier-practice",
+      "practiceCharacter": {
+        "name": "Arthur Bell (Practice Subject)",
+        "role": "Night Watchman — Harborline Wharf",
+        "background": "Worked the wharf stretch for nine years. Keeps a pocket log of lantern rounds.",
+        "initialStatement": "\"I walked past the clockshop once before seven. The blinds were already drawn.\"",
+        "note": "Notice that a statement records what a person claims to recall—not yet independent confirmation of what occurred."
+      }
+    },
+    {
+      "id": "TUT-05",
+      "index": "05",
+      "title": "Interviews & Presenting Evidence",
+      "summary": "During interviews, you can ask standard questions or present recovered evidence directly. Presenting relevant material can prompt a clarification—or reveal evasiveness—that general questioning never surfaces.",
+      "taskPrompt": "Ask the practice question, then present the counter receipt (PRC-01) to see how the response changes.",
+      "interactionType": "interview-practice",
+      "practiceDialogue": {
+        "speaker": "Arthur Bell",
+        "initial": "\"Just another quiet shift down by the pier. Nothing unusual.\"",
+        "generalReply": "\"I checked the front door around seven. Never went inside the shop.\"",
+        "evidenceLabel": "Present Counter Receipt (PRC-01)",
+        "evidenceReply": "\"Well—I did step inside briefly to warm my hands at 6:40. I didn't touch the trays, though.\""
+      }
+    },
+    {
+      "id": "TUT-06",
+      "index": "06",
+      "title": "Investigation Journal",
+      "summary": "The Case Journal automatically keeps a chronological trail of rooms entered, exhibits recovered, and statements recorded. You can also append your own field notes at any point.",
+      "taskPrompt": "Write a brief practice field note below and log it into the sample journal.",
+      "interactionType": "journal-practice"
+    },
+    {
+      "id": "TUT-07",
+      "index": "07",
+      "title": "Evidence Board",
+      "summary": "The Evidence Board lets you lay out exhibits, people, rooms, and notes spatially. Connecting two items records a structured relationship—and lets you distinguish established facts from assumptions or theories.",
+      "taskPrompt": "Connect the two practice items below to create an explicit link (and notice you can classify or remove any connection).",
+      "interactionType": "board-practice"
+    },
+    {
+      "id": "TUT-08",
+      "index": "08",
+      "title": "Investigative Reasoning",
+      "summary": "Whenever you commit to a major step during an investigation, you will be asked to write your reasoning before continuing. Recording what influenced you, what assumptions you hold, and what remains uncertain keeps your own case record honest and auditable.",
+      "taskPrompt": "Write a brief practice rationale explaining how you would check the clockshop receipt before closing the practice file.",
+      "interactionType": "reasoning-practice"
+    }
+  ]
+}
+

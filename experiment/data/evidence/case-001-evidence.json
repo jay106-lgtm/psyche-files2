@@ -1,0 +1,371 @@
+{
+  "schemaVersion": "1.0.0",
+  "caseId": "CASE-001",
+  "evidence": [
+    {
+      "id": "EVD-001",
+      "code": "EVD-001",
+      "title": "Initial Scene Photographs",
+      "category": "PHOTOGRAPHIC RECORD",
+      "image": "assets/images/library-study.jpg",
+      "source": "Estate intake team — 11:42 PM",
+      "description": "Six monochrome plates documenting the private library upon discovery. Adrian Voss lies near the low hearth table; the Persian runner shows minor lateral displacement, and a heavy cast-bronze bookend rests slightly off-axis near the lower shelf.",
+      "summary": "Monochrome record of the private library immediately after discovery at 11:25 PM.",
+      "discoveryConditions": "Included in initial briefing packet.",
+      "reliability": "High (contemporaneous visual record; lighting obscures fine surface detail)",
+      "establishes": "Voss was found near the hearth table; the runner shifted slightly; the bronze bookend was not sitting in its usual paired position beside the upper shelf.",
+      "doesNotEstablish": "Does not confirm exact time of death, whether the runner shifted during a fall or staging, or who last handled the bookend.",
+      "relatedCharacters": ["CHR-ADRIAN"],
+      "relatedLocations": ["LOC-LIBRARY"],
+      "relatedEvidence": ["EVD-002", "EVD-010"],
+      "availabilityConditions": "Initial"
+    },
+    {
+      "id": "EVD-002",
+      "code": "EVD-002",
+      "title": "Preliminary Medical Report",
+      "category": "MEDICAL RECORD",
+      "image": "assets/images/evidence-watch.jpg",
+      "source": "On-call county physician — preliminary exam",
+      "description": "Notes a single severe blunt-force trauma wound along the left parietal region consistent with impact from a heavy, angled hard object. Preliminary estimate places the fatal incident broadly between 10:35 PM and 11:05 PM. Full toxicology and microscopic transfer analysis remain pending.",
+      "summary": "Preliminary blunt-force assessment placing the fatal incident between 10:35 PM and 11:05 PM.",
+      "discoveryConditions": "Included in initial briefing packet.",
+      "reliability": "Moderate-High (preliminary external exam only; exact minute cannot be fixed without full autopsy)",
+      "establishes": "Fatal head injury consistent with impact from an angled heavy object; approximate window between 10:35 PM and 11:05 PM. Angle sits awkwardly high for an unobstructed slip against the low hearth rug.",
+      "doesNotEstablish": "Does not definitively rule out every secondary fall scenario, identify the specific object with certainty, or name who struck the blow.",
+      "relatedCharacters": ["CHR-ADRIAN"],
+      "relatedLocations": ["LOC-LIBRARY"],
+      "relatedEvidence": ["EVD-001", "EVD-004"],
+      "availabilityConditions": "Initial"
+    },
+    {
+      "id": "EVD-003",
+      "code": "EVD-003",
+      "title": "Gallery Inventory",
+      "category": "ARCHIVE RECORD",
+      "image": "assets/images/gallery-crime-scene.jpg",
+      "source": "Blackwood Manor Registrar",
+      "description": "Complete holdings sheet for the north wing Art Gallery. Lists 14 works; item #07 — 'The Orchard at Dusk' (attributed European landscape) — is marked absent. Curatorial sign-off across recent annual audits bears Isabelle Laurent's initials.",
+      "summary": "Holdings sheet confirming 'The Orchard at Dusk' is missing and catalogued under Isabelle Laurent's audits.",
+      "discoveryConditions": "Included in initial briefing packet.",
+      "reliability": "High (standing catalogue; physical wall check still required)",
+      "establishes": "'The Orchard at Dusk' was logged inside the gallery and audited by the curator. No authorized loan or transfer was entered.",
+      "doesNotEstablish": "Does not establish when the canvas left the wall or who removed it.",
+      "relatedCharacters": ["CHR-ADRIAN", "CHR-ISABELLE"],
+      "relatedLocations": ["LOC-GALLERY"],
+      "relatedEvidence": ["EVD-007", "EVD-008", "EVD-011"],
+      "availabilityConditions": "Initial"
+    },
+    {
+      "id": "EVD-004",
+      "code": "EVD-004",
+      "title": "Guest Arrival and Departure Records",
+      "category": "ACCESS LOG",
+      "image": "assets/images/corridor-night.jpg",
+      "source": "Main gate porter log — 23 October",
+      "description": "Records arrival times for all five guests between 7:40 PM and 8:20 PM. No departures were recorded prior to the 11:25 PM alarm. Interior wing doors were unlocked throughout the evening.",
+      "summary": "Gatehouse sheet confirming all five guests remained inside Blackwood Manor until discovery.",
+      "discoveryConditions": "Included in initial briefing packet.",
+      "reliability": "High for perimeter entry/exit; silent on interior movement",
+      "establishes": "All five guests entered before 8:25 PM and none departed before 11:25 PM.",
+      "doesNotEstablish": "Does not track room-to-room movement inside the manor or confirm private meetings.",
+      "relatedCharacters": ["CHR-ELENA", "CHR-MARCUS", "CHR-ISABELLE", "CHR-RICHARD", "CHR-NADIA"],
+      "relatedLocations": ["LOC-HALL"],
+      "relatedEvidence": ["EVD-005", "EVD-006"],
+      "availabilityConditions": "Initial"
+    },
+    {
+      "id": "EVD-005",
+      "code": "EVD-005",
+      "title": "Initial Witness Summaries",
+      "category": "STATEMENT RECORD",
+      "image": "assets/images/evidence-letter.jpg",
+      "source": "Brief intake notes taken at 11:50 PM",
+      "description": "Brief unprobed accounts gathered before interviews began. Elena reports remaining in the drawing room; Marcus claims he stayed downstairs; Richard states he spent the evening reviewing estate files; Nadia says she was reading notes in the hall; Isabelle claims she left Adrian alive in the library around 10:15 PM.",
+      "summary": "First brief accounts from all five guests—each concise, calm, and unverified.",
+      "discoveryConditions": "Included in initial briefing packet.",
+      "reliability": "Low-Moderate (uncorroborated self-reports collected during shock)",
+      "establishes": "The baseline account each guest chose to offer immediately after the alarm.",
+      "doesNotEstablish": "Does not confirm the accuracy or completeness of any guest's recollection or timing.",
+      "relatedCharacters": ["CHR-ELENA", "CHR-MARCUS", "CHR-ISABELLE", "CHR-RICHARD", "CHR-NADIA"],
+      "relatedLocations": ["LOC-DRAWING", "LOC-HALL"],
+      "relatedEvidence": ["EVD-004"],
+      "availabilityConditions": "Initial"
+    },
+    {
+      "id": "EVD-006",
+      "code": "EVD-006",
+      "title": "Manor Floor Plan",
+      "category": "ARCHITECTURAL RECORD",
+      "image": "assets/images/mansion-exterior.jpg",
+      "source": "Estate surveyor archive",
+      "description": "Ground-floor schematic linking the Main Hall to the Private Library, Drawing Room, West Study, and north-wing Art Gallery. A narrow service passage connects the rear of the Art Gallery directly to the locked Conservation Room.",
+      "summary": "Schematic showing rooms and the service passage between the Art Gallery and Conservation Room.",
+      "discoveryConditions": "Included in initial briefing packet.",
+      "reliability": "High (architectural blueprint)",
+      "establishes": "Walking distance from the Private Library to the Art Gallery is under 45 seconds via the Main Hall; the Conservation Room connects directly to the rear of the gallery without crossing the Drawing Room.",
+      "doesNotEstablish": "Does not show which doors were latched or who used each corridor during the evening.",
+      "relatedCharacters": [],
+      "relatedLocations": ["LOC-HALL", "LOC-LIBRARY", "LOC-GALLERY", "LOC-DRAWING", "LOC-STUDY", "LOC-CONSERVATION"],
+      "relatedEvidence": ["EVD-004", "EVD-012"],
+      "availabilityConditions": "Initial"
+    },
+    {
+      "id": "EVD-007",
+      "code": "EVD-007",
+      "title": "Conservation Record",
+      "category": "ARCHIVE RECORD",
+      "image": "assets/images/archive-desk.jpg",
+      "source": "Conservation Room bench ledger",
+      "description": "Internal restoration log signed by Isabelle Laurent. Shows an unscheduled humidity-check entry dated 23 October with ink still faintly crisp along the margin, followed by a blank line where a crate seal number was usually recorded.",
+      "summary": "Recent restoration entry by Isabelle Laurent logged on 23 October with an omitted crate seal number.",
+      "discoveryConditions": "Examine the Art Gallery desk log or unlock Conservation Room access.",
+      "reliability": "High (handwritten estate ledger; exact entry hour not printed)",
+      "establishes": "Isabelle accessed or intended to access conservation materials on 23 October without completing the usual crate seal record.",
+      "doesNotEstablish": "Does not by itself confirm what object was placed in storage or prove involvement in Adrian's death.",
+      "relatedCharacters": ["CHR-ISABELLE"],
+      "relatedLocations": ["LOC-CONSERVATION", "LOC-GALLERY"],
+      "relatedEvidence": ["EVD-003", "EVD-012"],
+      "availabilityConditions": "Discoverable"
+    },
+    {
+      "id": "EVD-008",
+      "code": "EVD-008",
+      "title": "Provenance Certificate",
+      "category": "DOCUMENTARY",
+      "image": "assets/images/evidence-letter.jpg",
+      "source": "Private Library archive folder",
+      "description": "The authentication certificate for 'The Orchard at Dusk', co-signed by Isabelle Laurent years earlier. Paper stock watermarking and a transposed auction catalogue number conflict with the cited sale date; pencil marks in Adrian's hand circle both discrepancies.",
+      "summary": "Authentication certificate co-signed by Isabelle Laurent bearing Adrian's circled discrepancy notes.",
+      "discoveryConditions": "Inspect the desk folder inside the Private Library.",
+      "reliability": "High (signed original document with handwritten annotations)",
+      "establishes": "Isabelle Laurent signed off on flawed provenance documentation for 'The Orchard at Dusk', and Adrian Voss had personally identified those irregularities.",
+      "doesNotEstablish": "Does not alone prove when the authentication error became deliberate or establish what occurred during a confrontation.",
+      "relatedCharacters": ["CHR-ADRIAN", "CHR-ISABELLE", "CHR-NADIA"],
+      "relatedLocations": ["LOC-LIBRARY"],
+      "relatedEvidence": ["EVD-003", "EVD-009", "EVD-010"],
+      "availabilityConditions": "Discoverable"
+    },
+    {
+      "id": "EVD-009",
+      "code": "EVD-009",
+      "title": "Nadia's Source Document",
+      "category": "EXTERNAL RECORD",
+      "image": "assets/images/archive-desk.jpg",
+      "source": "Obtained from Nadia Reed during interview",
+      "description": "Copy of an archival auction register from an independent European dealer proving the real canvas matching the cited catalogue entry was destroyed or sold into a separate collection decades earlier—directly contradicting the certificate co-signed by Isabelle.",
+      "summary": "Independent auction register contradicting the provenance certificate for 'The Orchard at Dusk'.",
+      "discoveryConditions": "Present provenance or gallery concerns during Nadia Reed's interview.",
+      "reliability": "High (independent third-party register copy; warrants formal archive verification)",
+      "establishes": "Provides independent corroboration that the provenance claim supporting 'The Orchard at Dusk' is false.",
+      "doesNotEstablish": "Does not link Nadia or anyone else to physical presence in the Private Library at 10:48 PM.",
+      "relatedCharacters": ["CHR-NADIA", "CHR-ISABELLE", "CHR-ADRIAN"],
+      "relatedLocations": ["LOC-HALL", "LOC-DRAWING"],
+      "relatedEvidence": ["EVD-008", "EVD-010"],
+      "availabilityConditions": "Discoverable"
+    },
+    {
+      "id": "EVD-010",
+      "code": "EVD-010",
+      "title": "Private Correspondence",
+      "category": "CORRESPONDENCE",
+      "image": "assets/images/evidence-letter.jpg",
+      "source": "West Study locked blotter / Private Library tray",
+      "description": "Two separate letters held privately inside the estate: an unsent draft by Adrian requesting a formal inquiry into 'The Orchard at Dusk' certification, explicitly summoning Isabelle to his library after dinner; and a separate legal packet concerning questionable estate financial transfers reviewed by Richard Hale.",
+      "summary": "Adrian's unsent inquiry draft summoning Isabelle to the library—distinct from Richard's separate financial correspondence.",
+      "discoveryConditions": "Examine the Private Library writing tray or press Richard Hale in the West Study.",
+      "reliability": "High (dated drafts in Adrian's handwriting and firm letterhead)",
+      "establishes": "Adrian intended to confront Isabelle formally over the false authentication on 23 October. Richard's correspondence involves separate financial irregularities.",
+      "doesNotEstablish": "Does not prove that Isabelle struck Adrian—only that an explosive confrontation was imminent.",
+      "relatedCharacters": ["CHR-ADRIAN", "CHR-ISABELLE", "CHR-RICHARD"],
+      "relatedLocations": ["LOC-LIBRARY", "LOC-STUDY"],
+      "relatedEvidence": ["EVD-008", "EVD-009"],
+      "availabilityConditions": "Discoverable"
+    },
+    {
+      "id": "EVD-011",
+      "code": "EVD-011",
+      "title": "Gallery Photographs",
+      "category": "PHOTOGRAPHIC RECORD",
+      "image": "assets/images/evidence-bracket.jpg",
+      "source": "North wing Art Gallery examination",
+      "description": "Detailed close-ups of the empty mount for 'The Orchard at Dusk'. The brass bracket is intact and the braided wire shows neat unlatching rather than cutting or panic tearing. A faint velvet glove lint trace rests along the lower frame rail, consistent with conservation handling.",
+      "summary": "Close-ups showing calm, knowledgeable unlatching of the painting—not a hurried theft.",
+      "discoveryConditions": "Examine the empty painting wall inside the Art Gallery.",
+      "reliability": "High (undisturbed physical inspection)",
+      "establishes": "Whoever removed 'The Orchard at Dusk' understood gallery mounting hardware and acted calmly without forcing the frame.",
+      "doesNotEstablish": "Does not alone distinguish Isabelle from Marcus or another person familiar with the house.",
+      "relatedCharacters": ["CHR-ISABELLE", "CHR-MARCUS"],
+      "relatedLocations": ["LOC-GALLERY"],
+      "relatedEvidence": ["EVD-003", "EVD-007", "EVD-012"],
+      "availabilityConditions": "Discoverable"
+    },
+    {
+      "id": "EVD-012",
+      "code": "EVD-012",
+      "title": "Storage Inventory",
+      "category": "PHYSICAL / ARCHIVE RECORD",
+      "image": "assets/images/archive-desk.jpg",
+      "source": "Conservation Room lower crate compartment",
+      "description": "Comparison between the standing storage sheet and the physical crate bay inside the Conservation Room. Crate B-04 is logged empty, yet its interior false panel conceals 'The Orchard at Dusk' wrapped neatly in archival tissue—bearing fresh dust wipe marks along the latch.",
+      "summary": "Hidden canvas recovered inside Crate B-04 of the Conservation Room despite being logged empty.",
+      "discoveryConditions": "Inspect Crate B-04 inside the Conservation Room (requires noticing gallery/conservation discrepancy).",
+      "reliability": "High (direct physical recovery contradicting written register)",
+      "establishes": "'The Orchard at Dusk' never left Blackwood Manor. It was deliberately concealed inside the Conservation Room inside an access-controlled compartment.",
+      "doesNotEstablish": "Alone proves concealment, not murder—must be weighed together with EVD-001, EVD-002, EVD-008, and EVD-010.",
+      "relatedCharacters": ["CHR-ISABELLE", "CHR-ADRIAN"],
+      "relatedLocations": ["LOC-CONSERVATION", "LOC-GALLERY"],
+      "relatedEvidence": ["EVD-003", "EVD-007", "EVD-011"],
+      "availabilityConditions": "Conditional"
+    }
+  ],
+  "locations": [
+    {
+      "id": "LOC-LIBRARY",
+      "label": "Private Library",
+      "subtitle": "Where Adrian Voss was discovered at 11:25 PM",
+      "image": "assets/images/library-study.jpg",
+      "unlockedByDefault": true,
+      "description": "Walnut shelves climb to the darkened ceiling. A heavy desk stands beside the rain-streaked glass, and a low hearth table sits over a slightly shifted Persian runner.",
+      "hotspots": [
+        {
+          "id": "HS-LIB-DESK",
+          "label": "Desk Archive Folder",
+          "summary": "A slim linen folder rests tucked beneath Adrian's blotter.",
+          "detail": "Inside sits the signed provenance certificate for 'The Orchard at Dusk' (EVD-008). Adrian circled two anomalies in dark pencil: a mismatched watermark and an impossible auction date.",
+          "unlocksEvidence": "EVD-008",
+          "unlocksFlag": "found_provenance_discrepancy"
+        },
+        {
+          "id": "HS-LIB-TRAY",
+          "label": "Writing Tray Draft",
+          "summary": "A folded correspondence draft waits beneath a brass paperweight.",
+          "detail": "In Adrian's hurried hand, the unsent draft requests a formal provenance review and explicitly notes he asked Isabelle Laurent to meet him privately after dinner (EVD-010).",
+          "unlocksEvidence": "EVD-010",
+          "unlocksFlag": "found_adrian_draft"
+        },
+        {
+          "id": "HS-LIB-HEARTH",
+          "label": "Hearth Table & Bronze Bookend",
+          "summary": "One of two matched cast-bronze bookends sits awkwardly near the lower shelf.",
+          "detail": "The heavy bronze edge contrasts with the rest of the tidy shelving. The shifted runner beside the hearth appears pushed straight back rather than crumpled beneath sliding weight.",
+          "unlocksFlag": "inspected_bookend_scene"
+        }
+      ]
+    },
+    {
+      "id": "LOC-GALLERY",
+      "label": "Art Gallery",
+      "subtitle": "North wing — missing painting wall",
+      "image": "assets/images/gallery-crime-scene.jpg",
+      "unlockedByDefault": true,
+      "description": "A hushed long room lined with dimly lit frames. At center hangs only an empty patch of unfaded wall where 'The Orchard at Dusk' rested.",
+      "hotspots": [
+        {
+          "id": "HS-GAL-WALL",
+          "label": "Empty Wall Mount",
+          "summary": "Examine the bare brass bracket and hanging hardware.",
+          "detail": "Detailed inspection reveals calm, clean unlatching—not forced cutting or panicked removal—and a faint thread of pale velvet conservation lint along the lower frame rail (EVD-011).",
+          "unlocksEvidence": "EVD-011",
+          "unlocksFlag": "inspected_gallery_wall"
+        },
+        {
+          "id": "HS-GAL-LEDGER",
+          "label": "Curator's Bench Register",
+          "summary": "A bound sheet near the north service door logs conservation access.",
+          "detail": "An entry in Isabelle Laurent's hand dated 23 October notes an unscheduled humidity check, with the crate seal number left blank (EVD-007). The service door connects straight to the Conservation Room.",
+          "unlocksEvidence": "EVD-007",
+          "unlocksFlag": "found_conservation_clue",
+          "unlocksLocation": "LOC-CONSERVATION"
+        }
+      ]
+    },
+    {
+      "id": "LOC-DRAWING",
+      "label": "Drawing Room",
+      "subtitle": "Where the family gathered after dinner",
+      "image": "assets/images/corridor-night.jpg",
+      "unlockedByDefault": true,
+      "description": "Low amber sconces cast soft shadows over velvet settees. Unfinished glasses remain untouched on side tables.",
+      "hotspots": [
+        {
+          "id": "HS-DRW-SIDE",
+          "label": "Side Table Glassware",
+          "summary": "Two crystal tumblers sit beside a cold teapot.",
+          "detail": "A half-folded legal note margin peeks from beneath a saucer—mentioning revisions to estate distributions, matching the tension Elena Voss appeared reluctant to discuss."
+        },
+        {
+          "id": "HS-DRW-DOOR",
+          "label": "Sightline to the Main Hall",
+          "summary": "Check what is actually visible from the Drawing Room doorway.",
+          "detail": "From any chair inside, a guest can hear footsteps along the Main Hall floor—but cannot see who enters either the Private Library or the north-wing Art Gallery."
+        }
+      ]
+    },
+    {
+      "id": "LOC-STUDY",
+      "label": "West Study",
+      "subtitle": "Richard Hale's evening workspace",
+      "image": "assets/images/archive-desk.jpg",
+      "unlockedByDefault": true,
+      "description": "A smaller paneled room carrying leather folios, estate ledgers, and Richard Hale's open briefcase.",
+      "hotspots": [
+        {
+          "id": "HS-STD-FOLIO",
+          "label": "Estate Legal Portfolio",
+          "summary": "Correspondence stamped by Hale's law firm lies partially tucked behind tax sheets.",
+          "detail": "The letters reference irregular private transfers unrelated to the gallery painting—explaining why Richard Hale kept his door shut and looked visibly uneasy after dinner.",
+          "unlocksEvidence": "EVD-010",
+          "unlocksFlag": "found_richard_correspondence"
+        }
+      ]
+    },
+    {
+      "id": "LOC-HALL",
+      "label": "Main Hall & Corridors",
+      "subtitle": "Connecting artery between wings",
+      "image": "assets/images/corridor-night.jpg",
+      "unlockedByDefault": true,
+      "description": "High marble flagstones echo every footstep linking the front gate, Drawing Room, Private Library, West Study, and the north-wing Gallery passage.",
+      "hotspots": [
+        {
+          "id": "HS-HAL-CLOCK",
+          "label": "Longcase Hall Clock",
+          "summary": "Check the chime interval against guest recollections.",
+          "detail": "The hall clock runs accurately with the porter's gatehouse watch. Its heavy chime marks every half-hour clearly enough to hear from the library and corridor."
+        },
+        {
+          "id": "HS-HAL-BENCH",
+          "label": "Guest Coat Bench",
+          "summary": "Coats and satchels remain neatly lined along the wainscoting.",
+          "detail": "Nadia Reed's slim leather satchel carries clipped archival indices referencing European gallery auction records—quietly tucked inside her travel coat."
+        }
+      ]
+    },
+    {
+      "id": "LOC-CONSERVATION",
+      "label": "Conservation Room",
+      "subtitle": "Service-linked archival storage behind the gallery",
+      "image": "assets/images/evidence-bracket.jpg",
+      "unlockedByDefault": false,
+      "unlockHint": "Access unlocks once records or physical traces point toward the service passage behind the Art Gallery.",
+      "description": "Cooler and quieter than the rest of the manor. Flat archival drawers, varnish jars, cotton gloves, and numbered wooden shipping crates fill the walls.",
+      "hotspots": [
+        {
+          "id": "HS-CON-CRATE",
+          "label": "Storage Crate B-04",
+          "summary": "The inventory sheet marks B-04 empty—yet its brass latch shows fresh wipe marks.",
+          "detail": "Behind a false interior backing inside Crate B-04 rests 'The Orchard at Dusk', wrapped neatly in clean archival tissue (EVD-012). The painting never left Blackwood Manor.",
+          "unlocksEvidence": "EVD-012",
+          "unlocksFlag": "found_hidden_painting"
+        },
+        {
+          "id": "HS-CON-GLOVES",
+          "label": "Conservation Glove Tray",
+          "summary": "Cotton and pale velvet handling gloves rest beside the work lamp.",
+          "detail": "One pair sits slightly damp from recent handling and matches the faint pale lint residue observed along the empty gallery frame rail."
+        }
+      ]
+    }
+  ]
+}
