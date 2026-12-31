@@ -1,8 +1,10 @@
-# THE PSYCHE FILES — Milestone 1 Prototype
+# THE PSYCHE FILES
 
-Cinematic noir interactive psychological investigation prototype built with **HTML5, CSS3, Vanilla ES6+ JavaScript, GSAP (+ ScrollTrigger), LocalStorage, Google Fonts, and Lucide icons**.
+Cinematic interactive psychological thriller archive built with **HTML5, CSS3, Vanilla ES6+ JavaScript, GSAP (+ ScrollTrigger), LocalStorage, Google Fonts, and Lucide icons**.
 
-> **Prototype Notice:** All narrative entries inside `CASE-001 — The Last Guest` beyond the core premise (Adrian Voss, missing painting, six guests, three central questions) are **clearly labelled interface demonstration content**. No canonical murder solution, character history, or final continuity has been invented.
+Contains two complete playable case files:
+- **CASE 001 — The Last Guest** (Murder Mystery)
+- **CASE 002 — The Zero-Day Heist** (Psychological Heist Thriller)
 
 ## Running Locally
 
@@ -14,33 +16,20 @@ python -m http.server 8080
 
 Then open `http://localhost:8080` in your browser.
 
-## Architecture
+## Deploying to GitHub Pages
 
-- `index.html` — Semantic shell (Preloader, Opening Title, Archive/Case Selection, Case 001 Intro, Investigation Workspace, Modal & Toast layers)
+1. Push or upload the **contents** of this folder so `index.html`, `.nojekyll`, `css/`, `js/`, `data/`, and `assets/` all sit at the **root** of your GitHub repository (keeping the exact lowercase folder names).
+   - If uploading via the GitHub web UI, **do not flatten folders** — drag the `css`, `js`, `data`, and `assets` folders together with `index.html` and `.nojekyll` into the repository, or push using Git / GitHub Desktop.
+   - Tip: GitHub's web uploader hides dotfiles like `.nojekyll` in some file pickers; pushing via Git or GitHub Desktop keeps it automatically.
+2. In your GitHub repository, open **Settings → Pages**.
+3. Under **Build and deployment → Source**, select **Deploy from a branch**, pick **`main`** and **`/ (root)`**, then click **Save**.
+4. Open the published URL shown by GitHub Pages (`https://<username>.github.io/<repo>/`). Do **not** open `index.html` using GitHub's raw file viewer or a single-file previewer.
+
+## Project Structure
+
+- `index.html` — Semantic shell (uses clean `./` relative paths compatible with GitHub Pages subpaths)
+- `.nojekyll` — Tells GitHub Pages to serve all folders and assets statically
 - `css/` — `base.css`, `components.css`, `animations.css`, `responsive.css`
-- `js/`
-  - `app.js` — Orchestrator & bootstrap
-  - `storage-manager.js` — Versioned LocalStorage persistence (`the_psyche_files_store`, schema v1)
-  - `data-loader.js` — External JSON narrative loader
-  - `data-validator.js` — Validates missing scene references, invalid branch destinations, missing evidence dependencies, duplicate IDs, and invalid character references
-  - `state-manager.js` — Reactive central application state
-  - `audio-manager.js` — Optional synthesized Web Audio API soundscape (**OFF by default**, persistent toggle)
-  - `animation-manager.js` — GSAP choreography with `prefers-reduced-motion` support
-  - `scene-manager.js` — Asset preloader & curtain scene transitions
-  - `navigation.js` — Screen & workspace module routing
-  - `investigation-engine.js` — Branching engine (conditional unlocking, hidden paths, decision-dependent dialogue, reconvergence, immutable decision recording, multi-ending completion)
-  - `evidence-manager.js` — Discovery, inspection flags, inaccessible branch state
-  - `evidence-board.js` — Interactive SVG+DOM draggable graph board persisted as structured data
-  - `report-engine.js` — Psychological Observation Report across 5 analytical dimensions
-  - `ui-renderer.js` — Safe escaped DOM renderer for all screens and modules
-- `data/`
-  - `manifest.json`
-  - `cases/case-catalog.json`, `cases/case-001.json`
-  - `characters/case-001-characters.json`
-  - `evidence/case-001-evidence.json`
-- `assets/images/` — Cohesive noir visual plates & evidence photography
-
-## Replacing With Canonical Narrative Content
-
-Drop canonical JSON files into `data/cases/`, `data/characters/`, and `data/evidence/` matching the existing schema. On load, `data-validator.js` checks every cross-reference and reports any missing dependency or duplicate identifier.
-
+- `js/` — Modular ES6+ application (`app.js`, `state-manager.js`, `storage-manager.js`, `data-loader.js`, `data-validator.js`, `audio-manager.js`, `animation-manager.js`, `scene-manager.js`, `navigation.js`, `investigation-engine.js`, `evidence-manager.js`, `evidence-board.js`, `tutorial-engine.js`, `report-engine.js`, `ui-renderer.js`)
+- `data/` — `manifest.json`, `cases/`, `characters/`, `evidence/`, `tutorial/`
+- `assets/images/` — Case artwork, environments, and unique character portraits

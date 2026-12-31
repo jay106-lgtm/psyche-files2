@@ -11,10 +11,19 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="css/base.css?v=20261230-6" />
-  <link rel="stylesheet" href="css/components.css?v=20261230-6" />
-  <link rel="stylesheet" href="css/animations.css?v=20261230-6" />
-  <link rel="stylesheet" href="css/responsive.css?v=20261230-6" />
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+  <link rel="stylesheet" href="./css/animations.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+
+  <style>
+    /* Minimal critical fallback prevents flash of unstyled stacked screens */
+    html, body { margin: 0; background: #202630; color: #d1d5da; font-family: Georgia, serif; }
+    .app-screen { display: none; }
+    .app-screen.is-active { display: block; }
+    .app-screen--flex.is-active { display: flex; }
+    .hidden, .app-screen[hidden] { display: none !important; }
+  </style>
 
   <script async src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
   <script async src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
@@ -58,7 +67,7 @@
   <!-- 2. Opening Title Screen -->
   <section class="app-screen app-screen--flex opening-screen" id="screen-opening" aria-label="Title Sequence">
     <div class="opening-bg" aria-hidden="true">
-      <img src="assets/images/mansion-exterior.jpg" alt="" class="opening-bg__img ambient-drift" />
+      <img src="./assets/images/mansion-exterior.jpg" alt="" class="opening-bg__img ambient-drift" />
       <div class="opening-bg__scrim"></div>
     </div>
     <div class="opening-content">
@@ -183,6 +192,18 @@
   <div id="modal-root"></div>
   <div class="toast-stack" id="toast-stack" aria-live="polite"></div>
 
-  <script type="module" src="js/app.js?v=20261230-8"></script>
+  <script>
+    // Warn clearly if stylesheets were omitted when uploading to GitHub
+    window.addEventListener("load", function () {
+      var bgMain = getComputedStyle(document.documentElement).getPropertyValue("--bg-main").trim();
+      if (!bgMain) {
+        var box = document.createElement("div");
+        box.style.cssText = "position:fixed;inset:1.5rem auto auto 50%;transform:translateX(-50%);z-index:9999;max-width:620px;width:92%;padding:1.1rem 1.4rem;background:#29323e;color:#d1d5da;border:1px solid #986b76;font-family:sans-serif;font-size:14px;line-height:1.5;box-shadow:0 16px 40px rgba(0,0,0,.45);";
+        box.innerHTML = "<strong>Stylesheets not found.</strong> Make sure the <code>css/</code>, <code>js/</code>, <code>data/</code>, and <code>assets/</code> folders are uploaded alongside <code>index.html</code> (keeping exact lowercase names) and serve the site via GitHub Pages rather than opening the raw HTML file.";
+        document.body.appendChild(box);
+      }
+    });
+  </script>
+  <script type="module" src="./js/app.js"></script>
 </body>
 </html>

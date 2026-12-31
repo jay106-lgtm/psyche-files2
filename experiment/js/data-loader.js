@@ -16,25 +16,25 @@ async function fetchJson(path) {
 
 export class DataLoader {
   async loadAll() {
-    const manifest = await fetchJson("data/manifest.json");
+    const manifest = await fetchJson("./data/manifest.json");
     const entries = manifest.cases || [];
     if (entries.length === 0) {
       throw new Error("Manifest defines no cases.");
     }
 
     const [catalogData, investigatorTutorial, operationalTutorial] = await Promise.all([
-      fetchJson(entries[0].catalogPath),
-      fetchJson("data/tutorial/briefing.json"),
-      fetchJson("data/tutorial/operational-briefing.json")
+      fetchJson(`./${entries[0].catalogPath.replace(/^\.\//, "")}`),
+      fetchJson("./data/tutorial/briefing.json"),
+      fetchJson("./data/tutorial/operational-briefing.json")
     ]);
 
     const caseBundles = {};
     await Promise.all(
       entries.map(async (entry) => {
         const [caseData, characterData, evidenceData] = await Promise.all([
-          fetchJson(entry.casePath),
-          fetchJson(entry.charactersPath),
-          fetchJson(entry.evidencePath)
+          fetchJson(`./${entry.casePath.replace(/^\.\//, "")}`),
+          fetchJson(`./${entry.charactersPath.replace(/^\.\//, "")}`),
+          fetchJson(`./${entry.evidencePath.replace(/^\.\//, "")}`)
         ]);
         const validation = validateCaseBundle(caseData, characterData, evidenceData);
         if (!validation.valid) {
